@@ -3,7 +3,7 @@ function getPoint():[x:number, y:number]{
 }
 
 const [x,y]=getPoint();//Sequential array Destructuring.
-//Ts reads the return signature og getPoint(),maps the positions and automatically infers 
+//Ts reads the return signature of getPoint(),maps the positions and automatically infers 
 //that both x and y are indipendent local variables of type number.
 const point=getPoint();
 //Golden rule:
