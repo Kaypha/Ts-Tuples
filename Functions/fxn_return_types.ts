@@ -1,4 +1,4 @@
-const logAlbumInfo=({title,trackCounter,isReleased}:{
+const logAlbumInfo3=({title,trackCounter,isReleased}:{
 title:string;
 trackCounter:number;
 isReleased:boolean;
